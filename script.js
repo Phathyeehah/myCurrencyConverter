@@ -64,9 +64,9 @@ function getConvert(){
 
        exchangeRate.innerHTML= `1 ${fromCurrency.value} = ${exchangeRate.toFixed(4)} ${toCurrency.value}`;
      })
-      .catch() => {
-           exchangeRateTxt.innerText = "Error converting currency";
-     } 
+      //.catch() => {
+          // exchangeRateTxt.innerText = "Error converting currency";
+    // } 
  }       
        
         
