@@ -184,4 +184,5 @@ button{
     border:solid;
     border-color: rgb(163, 148, 148);
     color: rgb(105, 46, 201);
+    cursor: pointer;
 }

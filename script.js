@@ -10,8 +10,6 @@ const conversion = document.querySelectorAll(".conversion select"),
  toCurrency = document.querySelector(".to select"),
 getButton = document.querySelector("form button");
 
-
-
 for (let i = 0; i < conversion.length; i++) {
     for(currency_list in country_list){
         let optionTag = `<option value="${currency_list}">${currency_list}</option>`;
@@ -31,26 +29,20 @@ getButton.addEventListener("click", e =>{
     getConvert();
 });
 
-const exchangeIcon = document.querySelector("exchange.icon")
-exchangeIcon.addEventListener("click",()=>{ 
-    let icon = fromCurrency.value;
-    fromCurrency.value = toCurrency.value;
-    toCurrency.value = icon;
-    getConvert();
-})
 
 function getConvert(){
     const amount = document.querySelector(".amount input");
     const exchangeRate = document.querySelector(".rate p");
    const exchangeRateTxt = document.querySelector(".rate header");
-
+   const exchangeTxt =  document.querySelector(".rate h3");
+   
     let amountVal = amount.value;
     if(amountVal == "" || amountVal == "0"){
         amount.value = "1";
          amountVal = 1;
     }
 
-    exchangeRateTxt.innerText = "Getting exchange rate...";
+    exchangeTxt.innerText = "Getting exchange rate...";
     let url = `https://v6.exchangerate-api.com/v6/ba53cfec2497e4ad548547b7/latest/${fromCurrency.value}`;
  
     fetch (url)
