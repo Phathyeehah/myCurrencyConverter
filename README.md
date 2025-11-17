@@ -11,8 +11,7 @@ The Currency Converter App enables users to convert amounts between currencies u
 - Error handling for invalid input and API failures
 
 ## Screenshots
-![App Screenshot](<img width="518" height="585" alt="currencyConverter" src="https://github.com/user-attachments/assets/c75c86d0-1620-4788-a9ab-8adf4ca6ab14" />)
-<img width="501" height="626" alt="Screenshot From 2025-11-15 12-09-36" src="https://github.com/user-attachments/assets/aac5883c-d815-40e7-990b-800fbcd189fa" />
+![App Screenshot]<img width="529" height="645" alt="image" src="https://github.com/user-attachments/assets/b671ccba-210e-44a3-aa1c-a03398f23b1b" />
 
 ## Usage
 1. Choose the source and target currencies.
