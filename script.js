@@ -41,8 +41,8 @@ exchangeIcon.addEventListener("click",()=>{
 
 function getConvert(){
     const amount = document.querySelector(".amount input");
-    const exchangeRateTxt = document.querySelector(".rate");
-    exchangeRateTxt = document.querySelector(".rate");
+    const exchangeRate = document.querySelector(".rate p");
+   const exchangeRateTxt = document.querySelector(".rate header");
 
     let amountVal = amount.value;
     if(amountVal == "" || amountVal == "0"){
@@ -69,7 +69,8 @@ function getConvert(){
        // return; 
       //  console.log(totalExchangeRate);
        exchangeRateTxt.innerHTML = `${amountVal} ${fromCurrency.value} = ${totalExchangeRate} ${toCurrency.value}`;
-        `Exchange Rate: 1 ${fromCurrency.value} = ${exchangeRate.toFixed(4)} ${toCurrency.value}`;
+
+       exchangeRate.innerHTML= `1 ${fromCurrency.value} = ${exchangeRate.toFixed(4)} ${toCurrency.value}`;
      })
       //.catch() => {
           // exchangeRateTxt.innerText = "Error converting currency";
