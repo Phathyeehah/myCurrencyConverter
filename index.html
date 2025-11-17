@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY CURRENCY CONVERTER APP</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="content">
+         <div class="h1">
+            <header>Currency Converter</header>
+         </div>
+         <form>
+            <div class="exchange">
+               <div class="amount">
+                   <label for="amount">
+                       Amount
+                   </label> 
+                   <div class="input"><input type="number" value="1" ></div>  
+               </div>
+               <div class="conversion">  
+                  <div class="from">
+                        <label for="from">
+                             From
+                        </label >
+                        <div class="select-box">
+                           <select></select>
+                         </div>    
+                   </div>
+                   <div id="icon">⥯</div>
+                   <div class="to">
+                       <label for="to">
+                          To
+                       </label>
+                        <div class="select-box">
+                           <select></select>
+                        </div>    
+                   </div>
+                   
+               </div>
+               <div>
+                  <button type="submit">Convert</button>
+               </div>
+               <div class="rate">
+                  <header>5USD = 7500NGN</header>
+                  <h3>Exchange Rate</h3>
+                  <p> 1USD ⥧ 1500NGN </p>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
