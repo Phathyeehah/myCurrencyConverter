@@ -52,21 +52,17 @@ function getConvert(){
             }
             return response.json();
         })
-     //.then(response => response.json())
     .then(rate => {
-       let exchangeRate = rate.documentconversion_rates[toCurrency.value];
-       let totalExchangeRate = (amountVal * exchangeRate).toFixed(2);
-       // if (result.result === "error") {
-      //  rateDiv.textContent = API `Error: ${result["error-type"]}`;
-       // return; 
-      //  console.log(totalExchangeRate);
+       let rateValue = rate.conversion_rates[toCurrency.value];
+       let totalExchangeRate = (amountVal * rateValue).toFixed(2);
+       
        exchangeRateTxt.innerHTML = `${amountVal} ${fromCurrency.value} = ${totalExchangeRate} ${toCurrency.value}`;
 
-       exchangeRate.innerHTML= `1 ${fromCurrency.value} = ${exchangeRate.toFixed(4)} ${toCurrency.value}`;
+       exchangeRate.innerHTML= `1 ${fromCurrency.value} = ${rateValue.toFixed(4)} ${toCurrency.value}`;
      })
-      //.catch() => {
-          // exchangeRateTxt.innerText = "Error converting currency";
-    // } 
+      .catch(err => {
+          exchangeRateTxt.innerText = "Error converting currency";
+     } )
  }       
        
         
